@@ -1,8 +1,267 @@
-<div class="flex items-center gap-6">
-          <a href="rechtliches.html#impressum" class="text-[#f2eadc] hover:text-[#a6bd9d] no-underline transition-colors">
-            Impressum
-          </a>
-          <a href="rechtliches.html#datenschutz" class="text-[#f2eadc] hover:text-[#a6bd9d] no-underline transition-colors">
-            Datenschutz
-          </a>
-        </div>
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Impressum & Datenschutz · Weiherhaus Theater | Ortenburg</title>
+  <meta name="robots" content="noindex, follow" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --wood-deep: #1b140f;
+      --wood-bark: #261c15;
+      --wood-plank: #31241b;
+      --lamp-glow: #e39d4c;
+      --moss-green: #4e6346;
+      --moss-light: #a6bd9d;
+      --mask-red: #8d2a24;
+      --cream-paper: #f2eadc;
+      --cream-muted: #c7bba9;
+    }
+
+    body {
+      background-color: var(--wood-deep);
+      color: var(--cream-paper);
+      font-family: 'Nunito Sans', sans-serif;
+      background-image:
+        radial-gradient(ellipse at 50% 0%, rgba(227, 157, 76, 0.08) 0%, transparent 65%),
+        repeating-linear-gradient(
+          90deg,
+          rgba(255, 255, 255, 0.012) 0px,
+          rgba(255, 255, 255, 0.012) 1px,
+          transparent 1px,
+          transparent 18px
+        );
+    }
+
+    h1, h2, h3 {
+      font-family: 'Fraunces', serif;
+      font-variation-settings: "SOFT" 80, "WONK" 1;
+    }
+
+    .wood-card {
+      background: linear-gradient(145deg, rgba(49, 36, 27, 0.85) 0%, rgba(38, 28, 21, 0.95) 100%);
+      border: 1px solid rgba(227, 157, 76, 0.16);
+      box-shadow: 0 10px 30px -10px rgba(10, 6, 4, 0.7);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-[#8d2a24] selection:text-[#f2eadc]">
+
+  <!-- NAVIGATION -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-[#1b140f]/88 backdrop-blur-md border-b border-[#e39d4c]/15">
+    <div class="max-w-5xl mx-auto px-5 py-2.5 flex items-center justify-between">
+      <a href="index.html#top" class="block">
+        <img src="Logo rot WH.png" alt="Theater Maskara – Weiherhaus Theater" class="h-14 sm:h-16 w-auto object-contain" />
+      </a>
+
+      <nav class="flex items-center gap-5 sm:gap-8 text-sm font-semibold text-[#f2eadc]">
+        <a href="#impressum" class="text-[#f2eadc] hover:text-[#a6bd9d] no-underline transition-colors">Impressum</a>
+        <a href="#datenschutz" class="text-[#f2eadc] hover:text-[#a6bd9d] no-underline transition-colors">Datenschutz</a>
+        <a href="index.html" class="px-3.5 py-1.5 rounded-md bg-[#4e6346]/45 hover:bg-[#4e6346]/70 border border-[#a6bd9d]/35 text-[#f2eadc] hover:text-[#a6bd9d] no-underline transition-colors">
+          Zurück zur Seite
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- INHALT -->
+  <main class="max-w-4xl mx-auto px-5 pt-32 pb-16 space-y-12">
+
+    <div>
+      <span class="inline-block px-3.5 py-1 rounded-full text-xs font-bold tracking-wider uppercase bg-[#261c15] text-[#e39d4c] border border-[#e39d4c]/30 mb-3">
+        Rechtliche Hinweise
+      </span>
+      <h1 class="text-3xl sm:text-5xl font-semibold text-[#f2eadc]">
+        Impressum & Datenschutz
+      </h1>
+      <p class="text-sm text-[#c7bba9] mt-2">
+        Weiherhaus Theater · Kamm 15C · 94496 Ortenburg
+      </p>
+    </div>
+
+    <!-- IMPRESSUM -->
+    <section id="impressum" class="scroll-mt-28 wood-card rounded-xl p-6 sm:p-8 space-y-6 text-sm sm:text-base text-[#dfd5c5] leading-relaxed">
+      <div class="border-b border-[#e39d4c]/20 pb-4">
+        <h2 class="text-2xl sm:text-3xl font-semibold text-[#f2eadc]">Impressum</h2>
+      </div>
+
+      <div class="space-y-2">
+        <h3 class="text-lg font-semibold text-[#e39d4c]">Angaben gemäß § 5 DDG (Digitale-Dienste-Gesetz)</h3>
+        <p>
+          <strong class="text-[#f2eadc]">Verantwortlich für das Weiherhaus Theater und diese Website:</strong><br />
+          Frieder Kahlert<br />
+          Weiherhaus Theater<br />
+          Kamm 15C<br />
+          94496 Ortenburg
+        </p>
+      </div>
+
+      <div class="space-y-2">
+        <h3 class="text-lg font-semibold text-[#e39d4c]">Kontakt</h3>
+        <p>
+          Telefon: <a href="tel:+491777810626" class="text-[#f2eadc] font-semibold hover:text-[#a6bd9d] no-underline transition-colors">0177 7810626</a> /
+          <a href="tel:+4985422415" class="text-[#f2eadc] font-semibold hover:text-[#a6bd9d] no-underline transition-colors">08542 2415</a><br />
+          E-Mail: <a href="mailto:info@kahlert.net" class="text-[#f2eadc] font-semibold hover:text-[#a6bd9d] no-underline transition-colors">info@kahlert.net</a> ·
+          <a href="mailto:post@weiherhaus-theater.de" class="text-[#f2eadc] font-semibold hover:text-[#a6bd9d] no-underline transition-colors">post@weiherhaus-theater.de</a><br />
+          Theaterbüro: Hintermarkt 9, 94496 Ortenburg
+        </p>
+      </div>
+
+      <div class="space-y-2">
+        <h3 class="text-lg font-semibold text-[#e39d4c]">Technische Umsetzung und Pflege der Website</h3>
+        <p>
+          Norbert Galiger (technische Einrichtung und Pflege im Auftrag des Weiherhaus Theaters)
+        </p>
+      </div>
+
+      <div class="space-y-2">
+        <h3 class="text-lg font-semibold text-[#e39d4c]">Redaktionelle Verantwortung (gemäß § 18 Abs. 2 MStV)</h3>
+        <p>
+          Frieder Kahlert<br />
+          Kamm 15C<br />
+          94496 Ortenburg
+        </p>
+      </div>
+
+      <div class="space-y-2">
+        <h3 class="text-lg font-semibold text-[#e39d4c]">Haftung für Inhalte</h3>
+        <p>
+          Die Inhalte dieser Seiten wurden mit größter Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte können wir jedoch keine Gewähr übernehmen. Als Diensteanbieter sind wir gemäß den allgemeinen Gesetzen für eigene Inhalte auf diesen Seiten verantwortlich. Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt. Eine diesbezügliche Haftung ist jedoch erst ab dem Zeitpunkt der Kenntnis einer konkreten Rechtsverletzung möglich. Bei Bekanntwerden von entsprechenden Rechtsverletzungen werden wir diese Inhalte umgehend entfernen.
+        </p>
+      </div>
+
+      <div class="space-y-2">
+        <h3 class="text-lg font-semibold text-[#e39d4c]">Haftung für Links</h3>
+        <p>
+          Unser Angebot enthält Links zu externen Websites Dritter (z. B. Künstlerseiten, Instagram, Theater Maskara), auf deren Inhalte wir keinen Einfluss haben. Deshalb können wir für diese fremden Inhalte auch keine Gewähr übernehmen. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber der Seiten verantwortlich. Rechtswidrige Inhalte waren zum Zeitpunkt der Verlinkung nicht erkennbar. Bei Bekanntwerden von Rechtsverletzungen werden wir derartige Links umgehend entfernen.
+        </p>
+      </div>
+
+      <div class="space-y-2">
+        <h3 class="text-lg font-semibold text-[#e39d4c]">Urheberrecht</h3>
+        <p>
+          Die durch den Seitenbetreiber bzw. die jeweiligen Urheber erstellten Inhalte, Fotos, Grafiken und Logos auf diesen Seiten unterliegen dem deutschen Urheberrecht. Beiträge Dritter sind als solche gekennzeichnet. Die Vervielfältigung, Bearbeitung, Verbreitung und jede Art der Verwertung außerhalb der Grenzen des Urheberrechtes bedürfen der schriftlichen Zustimmung des jeweiligen Urhebers bzw. des Verantwortlichen.
+        </p>
+      </div>
+    </section>
+
+    <!-- DATENSCHUTZ -->
+    <section id="datenschutz" class="scroll-mt-28 wood-card rounded-xl p-6 sm:p-8 space-y-6 text-sm sm:text-base text-[#dfd5c5] leading-relaxed">
+      <div class="border-b border-[#e39d4c]/20 pb-4">
+        <h2 class="text-2xl sm:text-3xl font-semibold text-[#f2eadc]">Datenschutzerklärung</h2>
+      </div>
+
+      <div class="space-y-2">
+        <h3 class="text-lg font-semibold text-[#e39d4c]">1. Verantwortlicher</h3>
+        <p>
+          Verantwortlicher im Sinne der Datenschutz-Grundverordnung (DSGVO) für die Verarbeitung personenbezogener Daten über diese Website ist:
+        </p>
+        <p>
+          Frieder Kahlert<br />
+          Weiherhaus Theater<br />
+          Kamm 15C<br />
+          94496 Ortenburg<br />
+          Telefon: 0177 7810626<br />
+          E-Mail: <a href="mailto:info@kahlert.net" class="text-[#f2eadc] font-semibold hover:text-[#a6bd9d] no-underline transition-colors">info@kahlert.net</a>
+        </p>
+      </div>
+
+      <div class="space-y-2">
+        <h3 class="text-lg font-semibold text-[#e39d4c]">2. Allgemeine Hinweise zur Datenverarbeitung</h3>
+        <p>
+          Wir nehmen den Schutz Ihrer persönlichen Daten sehr ernst und behandeln Ihre personenbezogenen Daten vertraulich und entsprechend den gesetzlichen Datenschutzvorschriften (insbesondere DSGVO und TDDDG) sowie dieser Datenschutzerklärung. Beim Besuch dieser Website werden keine eigenen Werbe-Cookies gesetzt und keine eigenen Web-Analyse- oder Tracking-Dienste eingesetzt.
+        </p>
+      </div>
+
+      <div class="space-y-2">
+        <h3 class="text-lg font-semibold text-[#e39d4c]">3. Bereitstellung der Website und Server-Logfiles (Hosting)</h3>
+        <p>
+          Beim Aufrufen dieser Website werden durch den Hosting-Anbieter automatisch Informationen erfasst und in sogenannten Server-Logfiles gespeichert (z. B. Browsertyp und -version, verwendetes Betriebssystem, Referrer-URL, aufgerufene Seite, Datum und Uhrzeit der Serveranfrage sowie die IP-Adresse).
+        </p>
+        <p>
+          <strong class="text-[#f2eadc]">Zweck und Rechtsgrundlage:</strong> Technische Bereitstellung, Auslieferung und Sicherheit der Website auf Grundlage unseres berechtigten Interesses gemäß Art. 6 Abs. 1 lit. f DSGVO. Die Website wird über GitHub Pages bereitgestellt; dabei kann eine Übermittlung technischer Verbindungsdaten an Server außerhalb der EU/des EWR (insbesondere in den USA) erfolgen, abgesichert durch geeignete Garantien (EU-US Data Privacy Framework bzw. Standardvertragsklauseln).
+        </p>
+      </div>
+
+      <div class="space-y-2">
+        <h3 class="text-lg font-semibold text-[#e39d4c]">4. Externe Schriften und Inhalte (Google Fonts / Tailwind CDN)</h3>
+        <p>
+          Zur Darstellung von Schriftarten und Layout-Stilen bindet diese Website beim Laden externe Ressourcen ein (insbesondere Google Fonts sowie das Tailwind-CSS-Skript über ein CDN). Beim Abruf dieser Ressourcen baut Ihr Browser eine Verbindung zu den Servern der jeweiligen Anbieter auf, wobei Ihre IP-Adresse übermittelt wird. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer einheitlichen und ansprechenden Darstellung der Website).
+        </p>
+      </div>
+
+      <div class="space-y-2">
+        <h3 class="text-lg font-semibold text-[#e39d4c]">5. Newsletter (Double-Opt-in über Brevo)</h3>
+        <p>
+          Wenn Sie sich über das Formular im Bereich <em>„Post vom Weiherhaus“</em> für unseren Newsletter anmelden, wird Ihre angegebene E-Mail-Adresse übermittelt und verarbeitet.
+        </p>
+        <p>
+          <strong class="text-[#f2eadc]">Ablauf (Double-Opt-in):</strong> Nach dem Absenden erhalten Sie eine Bestätigungs-E-Mail mit einem Bestätigungslink. Erst nach dem Klick auf diesen Link wird Ihre E-Mail-Adresse final für den Newsletter-Versand freigeschaltet und Sie werden auf die Website zurückgeleitet.
+        </p>
+        <p>
+          <strong class="text-[#f2eadc]">Dienstleister, Zweck und Rechtsgrundlage:</strong> Versand und Empfängerverwaltung erfolgen über <strong>Brevo</strong> (Sendinblue GmbH, Köpenicker Straße 126, 10179 Berlin, Deutschland) zum Zweck der Information über neue Veranstaltungen, Spielplan-Termine und den Kartenvorverkauf im Weiherhaus Theater. Rechtsgrundlage ist Ihre Einwilligung gemäß Art. 6 Abs. 1 lit. a DSGVO.
+        </p>
+        <p>
+          <strong class="text-[#f2eadc]">Widerruf / Abmeldung:</strong> Sie können Ihre Einwilligung jederzeit mit Wirkung für die Zukunft widerrufen – über den Abmeldelink am Ende jeder Newsletter-E-Mail oder per Nachricht an uns.
+        </p>
+      </div>
+
+      <div class="space-y-2">
+        <h3 class="text-lg font-semibold text-[#e39d4c]">6. Kartenreservierung und Kontaktaufnahme (Telefon, E-Mail, WhatsApp)</h3>
+        <p>
+          Wenn Sie per Telefon, E-Mail oder über den WhatsApp-Link eine Kartenreservierung anfragen oder Kontakt mit uns aufnehmen, werden Ihre Angaben (z. B. Name, Telefonnummer, E-Mail-Adresse, gewünschter Termin/Kartenanzahl sowie Ihre Nachricht) zur Bearbeitung Ihrer Anfrage gespeichert.
+        </p>
+        <p>
+          Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (vorvertragliche Maßnahmen / Vertragserfüllung bei Kartenreservierungen) bzw. Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der Beantwortung allgemeiner Anfragen). Wenn Sie freiwillig WhatsApp (WhatsApp Ireland Limited) nutzen, gelten ergänzend die Datenschutzbedingungen dieses Dienstes; alternativ stehen Ihnen jederzeit Telefon und E-Mail zur Verfügung.
+        </p>
+      </div>
+
+      <div class="space-y-2">
+        <h3 class="text-lg font-semibold text-[#e39d4c]">7. Externe Links</h3>
+        <p>
+          Auf der Website befinden sich Links zu externen Angeboten (z. B. Instagram unter <code>@weiherhaus.theater</code>, <code>theater-maskara.de</code> sowie Webseiten auftretender Künstlerinnen und Künstler). Erst wenn Sie aktiv auf einen solchen Link klicken, verlassen Sie diese Website und es gelten die Datenschutzbestimmungen des jeweiligen Zielanbieters.
+        </p>
+      </div>
+
+      <div class="space-y-2">
+        <h3 class="text-lg font-semibold text-[#e39d4c]">8. Speicherdauer und Ihre Rechte</h3>
+        <p>
+          Wir speichern personenbezogene Daten nur so lange, wie es für den jeweiligen Zweck erforderlich ist (z. B. bis zum Widerruf einer Newsletter-Einwilligung oder bis zur abschließenden Bearbeitung einer Anfrage) oder wie es gesetzliche Aufbewahrungspflichten vorsehen.
+        </p>
+        <p>
+          Ihnen stehen nach der DSGVO die Rechte auf <strong>Auskunft</strong> (Art. 15), <strong>Berichtigung</strong> (Art. 16), <strong>Löschung</strong> (Art. 17), <strong>Einschränkung der Verarbeitung</strong> (Art. 18), <strong>Datenübertragbarkeit</strong> (Art. 20), <strong>Widerspruch</strong> (Art. 21) sowie <strong>Widerruf erteilter Einwilligungen</strong> (Art. 7 Abs. 3) zu. Zudem besteht ein Beschwerderecht bei einer Datenschutz-Aufsichtsbehörde (in Bayern: Bayerisches Landesamt für Datenschutzaufsicht – BayLDA).
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="pt-6 pb-10 border-t border-[#e39d4c]/15">
+    <div class="max-w-5xl mx-auto px-5 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+      <div>
+        <a href="index.html" class="text-[#f2eadc] hover:text-[#a6bd9d] no-underline transition-colors">
+          © 2026 Weiherhaus Theater · Theater Maskara
+        </a>
+      </div>
+      <div class="flex items-center gap-6">
+        <a href="#impressum" class="text-[#f2eadc] hover:text-[#a6bd9d] no-underline transition-colors">
+          Impressum
+        </a>
+        <a href="#datenschutz" class="text-[#f2eadc] hover:text-[#a6bd9d] no-underline transition-colors">
+          Datenschutz
+        </a>
+        <a href="index.html" class="text-[#a6bd9d] hover:text-[#f2eadc] no-underline transition-colors font-semibold">
+          ← Startseite
+        </a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
